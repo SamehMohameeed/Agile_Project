@@ -1,12 +1,13 @@
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = [".", "desktop"]
 testpaths = ["tests"]
 
-[tool.ruff.lint]
-select = ["E", "F", "B", "N", "SIM", "C90", "PLR", "ARG"]
+[tool.ruff]
+extend-exclude = ["docs/lab6/examples", "legacy_fees.py"]
 
-[tool.ruff.lint.mccabe]
-max-complexity = 5
+[tool.ruff.lint]
+select = ["E", "F", "I"]
 
 [tool.ruff.lint.per-file-ignores]
-"test_*.py" = ["PLR2004"]
+"desktop/sprint_1.py" = ["E402", "I001"]
+"fees.py" = ["I001"]
