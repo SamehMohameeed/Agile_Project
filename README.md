@@ -44,8 +44,12 @@ An Agile **Python + CustomTkinter Desktop** application backed by **SQLite**, **
 
 ---
 
-## Quick Start (Clean Machine)
+## Download (`v1.0` Windows App)
+Download `Deadline_Exam_Planner.exe` directly from the [v1.0 Release](https://github.com/SamehMohameeed/Agile_Project/releases/tag/v1.0) to run without installing Python.
 
+---
+
+## Quick Start (Clean Machine)
 ```powershell
 # 1. Create & activate virtual environment
 python -m venv .venv
